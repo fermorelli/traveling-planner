@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: "Manrope", sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(183, 110, 82, 0.18), transparent 26%),
+    radial-gradient(circle at 15% 10%, rgba(197, 161, 90, 0.12), transparent 20%),
+    linear-gradient(180deg, #26211d 0%, #1c1a18 45%, #151311 100%);
+  background-color: #1c1a18;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.03em;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: #f4eee6;
+  background:
+    radial-gradient(circle at top, rgba(183, 110, 82, 0.18), transparent 26%),
+    radial-gradient(circle at 15% 10%, rgba(197, 161, 90, 0.12), transparent 20%),
+    linear-gradient(180deg, #26211d 0%, #1c1a18 45%, #151311 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.15;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 120px 120px;
+  mask-image: radial-gradient(circle at center, black 40%, transparent 88%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+img {
+  display: block;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(197, 161, 90, 0.35);
+  color: #f4eee6;
+}
+
+.recharts-sector:focus,
+.recharts-layer:focus {
+  outline: none;
+}
