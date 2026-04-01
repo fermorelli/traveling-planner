@@ -1,0 +1,1 @@
+import{j as o}from"./index-1346e45e.js";function i({label:t,active:r,onClick:e}){return o.jsx("button",{onClick:e,className:`rounded-full border px-4 py-2 text-sm font-semibold transition ${r?"border-transparent bg-parchment text-ink":"border-white/10 bg-white/5 text-parchment/70 hover:border-gold/40 hover:text-parchment"}`,children:t})}export{i as F};
